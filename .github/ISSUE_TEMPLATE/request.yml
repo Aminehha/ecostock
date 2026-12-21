@@ -1,0 +1,30 @@
+name: Get EcoStock
+description: Ask for this design or the full software for your shop. English, français, العربية.
+title: "Request: "
+labels: [request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this form.** Leave out phone numbers, addresses and passwords.
+        **Ce formulaire est public.** N'y mettez ni téléphone, ni adresse, ni mot de passe.
+        **يمكن للجميع قراءة هذا النموذج.** لا تكتب رقم هاتفك أو عنوانك أو كلمة السر.
+  - type: dropdown
+    id: want
+    attributes:
+      label: What do you want? / Que voulez-vous ? / ماذا تريد؟
+      options:
+        - The full software for my shop / Le logiciel complet / البرنامج الكامل
+        - Only the design / Le design seulement / التصميم فقط
+        - A question / Une question / سؤال
+    validations: { required: true }
+  - type: input
+    id: shop
+    attributes:
+      label: What kind of shop? / Quel type de magasin ? / ما نوع المتجر؟
+      placeholder: Grocery, clothes, phone parts…
+  - type: textarea
+    id: details
+    attributes:
+      label: What should it do for you? / De quoi avez-vous besoin ? / ماذا تحتاج؟
+    validations: { required: true }
