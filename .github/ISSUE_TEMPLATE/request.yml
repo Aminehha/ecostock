@@ -1,5 +1,5 @@
 name: Get EcoStock
-description: Ask for this design or the full software for your shop. English, français, العربية.
+description: Ask for this design or for EcoStock in your shop. English, français, العربية.
 title: "Request: "
 labels: [request]
 body:
@@ -14,7 +14,7 @@ body:
     attributes:
       label: What do you want? / Que voulez-vous ? / ماذا تريد؟
       options:
-        - The full software for my shop / Le logiciel complet / البرنامج الكامل
+        - EcoStock for my shop / EcoStock pour mon magasin / EcoStock لمتجري
         - Only the design / Le design seulement / التصميم فقط
         - A question / Une question / سؤال
     validations: { required: true }
