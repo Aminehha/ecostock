@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="images/banner.svg" alt="EcoStock: see what your shop really earns" width="100%">
+  <img src="images/banner.svg" alt="EcoStock: never run out, always know your real profit" width="100%">
 </p>
 
 <p align="center">
-  <b>Stock, customer debts and real profit for small shops.</b><br>
+  <b>Stock alerts and real profit for small shops.</b><br>
   In English, French and Arabic.
 </p>
 
 <p align="center">
-  <a href="https://ecostock-delta.vercel.app"><b>Try the live demo</b></a>
+  <a href="https://ecostock-delta.vercel.app"><b>Open the live demo</b></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/Aminehha/ecostock/issues/new?template=request.yml">Get EcoStock for your shop</a>
+  <a href="https://github.com/Aminehha/ecostock/issues/new?template=request.yml">Ask for EcoStock</a>
 </p>
 
 <p align="center">
-  <img src="images/demo.gif" alt="Selling half a shelf of coffee, recording a sale, taking a debt payment and switching the shop to Arabic" width="100%">
+  <img src="images/demo.webp" alt="The 3D shelf sells products, then a sale, a sample invoice, the debt book, analytics and the switch to Arabic" width="100%">
 </p>
 
 ## The problem
@@ -27,31 +27,36 @@ EcoStock counts it that way for every product, every delivery and every day.
 
 ## What it does
 
-| | |
-|---|---|
-| **Sell in one line** | Type a name or scan a barcode, press Enter. The profit shows before you confirm. |
-| **Return a sale** | Take back all or part of a sale. Stock, profit and debt are corrected together. |
-| **Debt book** | Put a sale on a customer's name, take payments, and see each person's history. |
-| **Net profit** | Rent, electricity, transport and salaries come off your profit each month. |
-| **To-do list** | Empty shelves, goods about to expire and stock that never sells, with how many to buy. |
-| **Suppliers** | See who sold you each product, at what price, and who is cheapest. |
-| **Barcode scanning** | Use a phone or laptop camera, or a handheld scanner. Pictures never leave the device. |
-| **Three languages** | English, French and Arabic. In Arabic the whole layout turns right to left. |
+<table>
+  <tr><td><b>Stock alerts</b></td><td>Empty and low products come first, with how many to buy.</td></tr>
+  <tr><td><b>Real profit</b></td><td>On every sale, every product and every day. You see it before you confirm.</td></tr>
+  <tr><td><b>Smart advice</b></td><td>What to reorder, what never sells, and what is about to expire.</td></tr>
+  <tr><td><b>Returns</b></td><td>Take back all or part of a sale. Stock, profit and debt are corrected together.</td></tr>
+  <tr><td><b>Debt book</b></td><td>Put a sale on a customer's name, take payments, and see each person's history.</td></tr>
+  <tr><td><b>Expenses</b></td><td>Rent, electricity, transport and salaries come off your profit.</td></tr>
+  <tr><td><b>Suppliers</b></td><td>Who sold you each product, at what price, and who is cheapest.</td></tr>
+  <tr><td><b>Barcodes</b></td><td>Scan with a phone or laptop camera. Pictures never leave the device.</td></tr>
+  <tr><td><b>Three languages</b></td><td>English, French and Arabic. In Arabic the whole layout turns right to left.</td></tr>
+</table>
 
 ## Screens
 
 <table>
   <tr>
-    <td width="50%"><img src="images/today.png" alt="Today page: sell box, latest sales, month total and to-do list"><br><b>Today</b>: sell, and see what you earned</td>
-    <td width="50%"><img src="images/products.png" alt="Product list with a shelf bar for each product"><br><b>Products</b>: how full each shelf is</td>
+    <td width="50%"><img src="images/home.png" alt="Front page with a 3D shelf of products and a live profit card"><br><b>Home</b>: a 3D shelf that sells. Touch a product to sell it</td>
+    <td width="50%"><img src="images/dashboard.png" alt="Dashboard with real profit, sales, alerts and advice"><br><b>Dashboard</b>: profit, alerts and advice</td>
   </tr>
   <tr>
-    <td><img src="images/debts.png" alt="Debt book with one customer's history open"><br><b>Debts</b>: who owes what, and why</td>
-    <td><img src="images/reports.png" alt="Reports with profit per day and best earners"><br><b>Reports</b>: what earns, and where money goes</td>
+    <td><img src="images/products.png" alt="Product cards with stock bars, prices and profit"><br><b>Products</b>: stock, price and profit of each one</td>
+    <td><img src="images/debts.png" alt="Debt book with what each customer owes and their history"><br><b>Debts</b>: who owes what, and why</td>
   </tr>
   <tr>
-    <td><img src="images/arabic.png" alt="The Today page in Arabic, laid out right to left"><br><b>Arabic</b>: fully right to left</td>
-    <td align="center"><img src="images/phone.png" alt="The Today page in French on a phone" width="46%"><br><b>Phone</b>: the same shop in your pocket</td>
+    <td><img src="images/analytics.png" alt="Analytics with sales and profit per day and best earners"><br><b>Analytics</b>: what earns, day by day</td>
+    <td><img src="images/invoice.png" alt="A sample supplier invoice being read line by line"><br><b>Invoice</b>: a sample invoice becomes stock (simulated)</td>
+  </tr>
+  <tr>
+    <td><img src="images/arabic.png" alt="The dashboard in Arabic, laid out right to left"><br><b>Arabic</b>: fully right to left</td>
+    <td align="center"><img src="images/phone.png" alt="The dashboard in French on a phone" width="46%"><br><b>Phone</b>: the same shop in your pocket</td>
   </tr>
 </table>
 
@@ -62,13 +67,14 @@ InvenTree and Grocy are excellent, much older and much bigger projects. They sol
 | | EcoStock | [InvenTree](https://github.com/inventree/InvenTree) | [Grocy](https://github.com/grocy/grocy) |
 |---|---|---|---|
 | Made for | The counter of a small shop | Parts and stock in workshops and companies | Groceries and chores at home |
+| State | Live demo | In daily use | In daily use |
 | Barcode scanning | Yes | Yes | Yes |
 | Expiry dates | Yes | Yes, as an option | Yes |
 | Arabic | Yes, right to left | Translated | Its README says right-to-left is not supported yet |
 | API and plugins | No | Yes | API |
 | Code | On request | Open source (MIT) | Open source (MIT) |
 
-**Choose InvenTree** to track parts, builds and many locations, or if you need an API. **Choose Grocy** for your own kitchen. **Choose EcoStock** if you sell over a counter and want to know what you earned and who owes you.
+**Choose InvenTree** to track parts, builds and many locations, or if you need an API. **Choose Grocy** for your own kitchen. **Look at EcoStock** to see how a shop can know what it earned and who owes it money.
 
 <sub>Checked in December 2026 against each project's own repository.</sub>
 
@@ -77,32 +83,23 @@ InvenTree and Grocy are excellent, much older and much bigger projects. They sol
 ```mermaid
 flowchart LR
   UI["Pages<br/>React + TypeScript"] --> Rules["Shop rules<br/>stock, profit, debts"]
-  Rules --> Demo["Demo<br/>your browser only"]
-  UI --> Full["Full version<br/>PostgreSQL"]
-  Rules -. "same test day,<br/>same results" .- Full
+  Rules --> Store["Sample shop<br/>kept in your browser"]
+  Home["Front page"] --> Shelf["3D shelf<br/>Three.js"]
 ```
 
-- **One set of rules, checked twice.** The demo runs the rules in TypeScript and the full version runs them in PostgreSQL. A test plays the same shop day through both and compares the books.
-- **Shops can't see each other.** The database gives each account only its own rows, and tests try to break in from a second account.
-- **Tested like a shopkeeper uses it.** Browser tests sell, return, take payments and scan a barcode filmed by a simulated camera.
-- **Small on purpose.** No interface kit and no trackers. The camera reader loads only when you scan.
+- **Nothing leaves your browser.** The demo has no server, no database, no account and no email. What you change stays on your device.
+- **Rules apart from the screens.** Every change to the shop goes through one tested file, so a sale, a return and a payment always agree.
+- **Tested like a shopkeeper uses it.** Browser tests sell, return, restock, take payments and scan a barcode filmed by a simulated camera.
+- **Light where it matters.** The 3D shelf and the camera reader load only when they are needed, and motion stops for people who ask their device for less.
 
-## Get EcoStock
+## Ask for EcoStock
 
 This page shows the project. The code isn't here, and there is nothing to download.
 
-If you want this design, or the full software with its own private database and sign-in, [send a request](https://github.com/Aminehha/ecostock/issues/new?template=request.yml). I'll set up your own version.
-
-Requests are public, so please leave out phone numbers and addresses.
-
-## What's next
-
-- Write off expired or broken goods as a loss
-- Print a receipt
-- Read a supplier's paper invoice from a photo
+If you want this design or the software, [send a request](https://github.com/Aminehha/ecostock/issues/new?template=request.yml) and say what your shop needs. Requests are public, so please leave out phone numbers and addresses.
 
 ---
 
-EcoStock began as a prototype made with Lovable, then was redesigned, rebuilt and extended.
+EcoStock started as a Lovable prototype and keeps its look. The shop rules, debt book, expenses, 3D shelf and tests came after.
 
 Made by [AmineDev](https://github.com/Aminehha). All rights reserved, see [LICENSE](LICENSE).
